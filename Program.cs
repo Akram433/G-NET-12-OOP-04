@@ -10,6 +10,7 @@ namespace Assignment_4
     {
         static void Main(string[] args)
         {
+
             #region Q1
             // Static binding, occurs at compile time. It is when the method to be called is determined based on the reference type of the object.
             // Dynamic binding, occurs at runtime. It is when the method to be called is determined based on the actual type of the object.
